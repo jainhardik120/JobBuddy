@@ -107,7 +107,7 @@ posthog==3.6.6
 protobuf==4.25.4
 psycopg2-binary==2.9.10
 pyarrow==17.0.0
-pyasn1==0.6.1
+pyasn1==0.6.3
 pyasn1_modules==0.4.1
 pycparser==2.22
 pydantic==2.9.1
