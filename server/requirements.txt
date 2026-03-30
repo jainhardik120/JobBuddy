@@ -114,7 +114,7 @@ pydantic==2.9.1
 pydantic_core==2.23.3
 pydeck==0.9.1
 pygame==2.6.1
-Pygments==2.18.0
+Pygments==2.20.0
 PyJWT==2.9.0
 PyMuPDF==1.24.10
 PyMuPDFb==1.24.10
