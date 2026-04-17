@@ -67,7 +67,7 @@ langchain==0.2.14
 langchain-community==0.2.12
 langchain-core==0.2.40
 langchain-groq==0.1.9
-langchain-text-splitters==0.2.4
+langchain-text-splitters==1.1.2
 langdetect==1.0.9
 langsmith==0.1.121
 lxml==5.3.0
