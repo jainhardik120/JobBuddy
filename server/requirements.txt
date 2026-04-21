@@ -124,7 +124,7 @@ pyproject_hooks==1.1.0
 pyreadline3==3.5.2
 PySocks==1.7.1
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 python-iso639==2024.4.27
 python-magic==0.4.27
 pytz==2024.2
